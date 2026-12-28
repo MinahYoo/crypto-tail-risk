@@ -1,0 +1,10 @@
+"pair","regime","mean_rho","sd_rho","share"
+"BTC-SPX","Normal",0.122,0.093,0.407
+"BTC-SPX","Stress",0.296,0.035,0.348
+"BTC-SPX","Crisis",0.423,0.045,0.245
+"BTC-GOLD","Normal",0.001,0.051,0.361
+"BTC-GOLD","Stress",0.107,0.026,0.353
+"BTC-GOLD","Crisis",0.218,0.049,0.286
+"BTC-BOND","Normal",-0.1,0.036,0.327
+"BTC-BOND","Stress",-0.027,0.018,0.266
+"BTC-BOND","Crisis",0.062,0.039,0.407
